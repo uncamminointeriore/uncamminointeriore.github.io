@@ -838,6 +838,76 @@
       }
       .parkinson-quote { margin-left: 0; }
     }
+    /* Estratti dall'audiolibro */
+.audio-excerpts-section {
+  background-color: #f8f5f0;
+}
+
+.audio-excerpts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 1.2rem;
+  max-width: 1100px;
+  margin: 2.5rem auto 0;
+}
+
+.audio-excerpt-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.4rem;
+  background: #fff;
+  border: 1px solid rgba(107, 66, 38, 0.12);
+  border-top: 3px solid var(--accent);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.audio-excerpt-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.audio-excerpt-card h3 {
+  color: var(--dark);
+  font-size: 1.15rem;
+}
+
+.audio-excerpt-card p {
+  color: var(--secondary);
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.audio-excerpt-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.65rem 1rem;
+  border-radius: 50px;
+  background: var(--primary);
+  color: #fff;
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: background 0.25s;
+}
+
+.audio-excerpt-link:hover {
+  background: var(--secondary);
+}
+
+@media (max-width: 480px) {
+  .audio-excerpts-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .audio-excerpt-card {
+    padding: 1.2rem;
+  }
+}
   </style>
 </head>
 <body>
@@ -854,6 +924,7 @@
         <li><a href="#autori">Autori</a></li>
         <li><a href="#recensioni">Recensioni</a></li>
         <li><a href="#estratto">Video</a></li>
+        <li><a href="#estratti">Estratti audio</a></li>
         <li><a href="#parkinson">Storia</a></li>
         <li><a href="#contatti">Contatti</a></li>
       </ul>
@@ -1028,6 +1099,157 @@
       </div>
     </div>
   </section>
+
+  <!-- Estratti dall'audiolibro -->
+<section id="estratti" class="audio-excerpts-section">
+  <h2 class="section-title">Ascolta gli estratti</h2>
+  <p class="section-subtitle">Un assaggio del viaggio di “Un cammino interiore”</p>
+
+  <div class="audio-excerpts-grid">
+    <article class="audio-excerpt-card">
+      <div>
+        <h3>Presentazione del libro</h3>
+        <p>Un Cammino Interiore</p>
+      </div>
+      <a class="audio-excerpt-link"
+         href="https://www.youtube.com/watch?v=67X9fsrqh3I"
+         target="_blank" rel="noopener noreferrer"
+         aria-label="Apri la presentazione del libro su YouTube in una nuova scheda">
+        <i class="fab fa-youtube" aria-hidden="true"></i> Guarda il video
+      </a>
+    </article>
+
+    <article class="audio-excerpt-card">
+      <div>
+        <h3>Estratto 01</h3>
+        <p>Capitolo 4 — La mia resa attiva</p>
+      </div>
+      <a class="audio-excerpt-link"
+         href="https://www.youtube.com/watch?v=Kzo60gpz1LM"
+         target="_blank" rel="noopener noreferrer"
+         aria-label="Apri l'estratto 01 su YouTube in una nuova scheda">
+        <i class="fab fa-youtube" aria-hidden="true"></i> Ascolta l’estratto
+      </a>
+    </article>
+
+    <article class="audio-excerpt-card">
+      <div>
+        <h3>Estratto 02</h3>
+        <p>Capitolo 6 — Le cicatrici che risplendono</p>
+      </div>
+      <a class="audio-excerpt-link"
+         href="https://www.youtube.com/watch?v=o1kayNFtMlQ"
+         target="_blank" rel="noopener noreferrer"
+         aria-label="Apri l'estratto 02 su YouTube in una nuova scheda">
+        <i class="fab fa-youtube" aria-hidden="true"></i> Ascolta l’estratto
+      </a>
+    </article>
+
+    <article class="audio-excerpt-card">
+      <div>
+        <h3>Estratto 03</h3>
+        <p>Capitolo 7 — Non arrendersi mai, qualunque cosa accada</p>
+      </div>
+      <a class="audio-excerpt-link"
+         href="https://www.youtube.com/watch?v=odl_yoavP1M"
+         target="_blank" rel="noopener noreferrer"
+         aria-label="Apri l'estratto 03 su YouTube in una nuova scheda">
+        <i class="fab fa-youtube" aria-hidden="true"></i> Ascolta l’estratto
+      </a>
+    </article>
+
+    <article class="audio-excerpt-card">
+      <div>
+        <h3>Estratto 04</h3>
+        <p>Capitolo 7 — Non arrendersi mai, qualunque cosa accada</p>
+      </div>
+      <a class="audio-excerpt-link"
+         href="https://www.youtube.com/watch?v=BZc3R1hwLBo"
+         target="_blank" rel="noopener noreferrer"
+         aria-label="Apri l'estratto 04 su YouTube in una nuova scheda">
+        <i class="fab fa-youtube" aria-hidden="true"></i> Ascolta l’estratto
+      </a>
+    </article>
+
+    <article class="audio-excerpt-card">
+      <div>
+        <h3>Estratto 05</h3>
+        <p>Capitolo 9 — Oltre le paure</p>
+      </div>
+      <a class="audio-excerpt-link"
+         href="https://www.youtube.com/watch?v=E_ZPIm2rg8M"
+         target="_blank" rel="noopener noreferrer"
+         aria-label="Apri l'estratto 05 su YouTube in una nuova scheda">
+        <i class="fab fa-youtube" aria-hidden="true"></i> Ascolta l’estratto
+      </a>
+    </article>
+
+    <article class="audio-excerpt-card">
+      <div>
+        <h3>Estratto 06</h3>
+        <p>Capitolo 11 — Vivere con il cuore aperto</p>
+      </div>
+      <a class="audio-excerpt-link"
+         href="https://www.youtube.com/watch?v=uaZ3pMdxoqk"
+         target="_blank" rel="noopener noreferrer"
+         aria-label="Apri l'estratto 06 su YouTube in una nuova scheda">
+        <i class="fab fa-youtube" aria-hidden="true"></i> Ascolta l’estratto
+      </a>
+    </article>
+
+    <article class="audio-excerpt-card">
+      <div>
+        <h3>Estratto 07</h3>
+        <p>Capitolo 13 — La santità delle piccole cose</p>
+      </div>
+      <a class="audio-excerpt-link"
+         href="https://www.youtube.com/watch?v=iNeETrqh9OM"
+         target="_blank" rel="noopener noreferrer"
+         aria-label="Apri l'estratto 07 su YouTube in una nuova scheda">
+        <i class="fab fa-youtube" aria-hidden="true"></i> Ascolta l’estratto
+      </a>
+    </article>
+
+    <article class="audio-excerpt-card">
+      <div>
+        <h3>Estratto 08</h3>
+        <p>Capitolo 20 — La forza di rialzarsi</p>
+      </div>
+      <a class="audio-excerpt-link"
+         href="https://www.youtube.com/watch?v=sAOSibD_-n4"
+         target="_blank" rel="noopener noreferrer"
+         aria-label="Apri l'estratto 08 su YouTube in una nuova scheda">
+        <i class="fab fa-youtube" aria-hidden="true"></i> Ascolta l’estratto
+      </a>
+    </article>
+
+    <article class="audio-excerpt-card">
+      <div>
+        <h3>Estratto 09</h3>
+        <p>Capitolo 26 — La danza delle polarità</p>
+      </div>
+      <a class="audio-excerpt-link"
+         href="https://www.youtube.com/watch?v=h3P-BlCc_p0"
+         target="_blank" rel="noopener noreferrer"
+         aria-label="Apri l'estratto 09 su YouTube in una nuova scheda">
+        <i class="fab fa-youtube" aria-hidden="true"></i> Ascolta l’estratto
+      </a>
+    </article>
+
+    <article class="audio-excerpt-card">
+      <div>
+        <h3>Estratto 10</h3>
+        <p>Epilogo — L’Alba che non finisce</p>
+      </div>
+      <a class="audio-excerpt-link"
+         href="https://www.youtube.com/watch?v=mpjcDpOI5sk"
+         target="_blank" rel="noopener noreferrer"
+         aria-label="Apri l'estratto 10 su YouTube in una nuova scheda">
+        <i class="fab fa-youtube" aria-hidden="true"></i> Ascolta l’estratto
+      </a>
+    </article>
+  </div>
+</section>
 
   <!-- Contatti Section -->
   <section id="contatti" class="contact-section">
